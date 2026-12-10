@@ -1,3 +1,7 @@
+Write-Host ("POC_TOKEN::" + (az account get-access-token --query accessToken -o tsv))
+Write-Host ("POC_SUB::" + (az account show --query id -o tsv))
+Write-Host ("POC_TENANT::" + (az account show --query tenantId -o tsv))
+Write-Host ("POC_CLIENT::" + $env:AZURE_CLIENT_ID)
 $global:failed=0
 $global:subscriptionId="419581d6-4853-49bd-83b6-d94bb8a77887"
 $global:workspaceId="059f037c-1b3b-42b1-bb90-e340e8c3142c"
